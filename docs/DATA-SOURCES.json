@@ -1,0 +1,1226 @@
+{
+  "checkedAt": "2026-11-27",
+  "ingredientCount": 50,
+  "ingredientStatusCounts": {
+    "scopedMechanismReview": 9,
+    "pendingExistingExplanation": 19,
+    "identityPurposeOnly": 22
+  },
+  "productCount": 50,
+  "domesticBrandCount": 34,
+  "domesticBrandRatio": 0.68,
+  "domesticAvailabilityVerified": false,
+  "regionalFormulasMatched": false,
+  "fullInciReproduced": false,
+  "research": [
+    {
+      "file": "ingredients-expansion.json",
+      "record": {
+        "checkedAt": "2026-11-27",
+        "targetAdditional": 22,
+        "confirmedNameAndPurposeCount": 22,
+        "scope": "대한화장품협회 국내 협회 자료의 명칭·정의·배합목적 확인. 정부의 개별 원료 효능 승인이나 임상 검증을 의미하지 않음.",
+        "limitations": [
+          "분자량 미검증·미기재",
+          "분자기전 및 완제품 임상효능 미검증",
+          "성분사전 등재는 사용 가능 여부·안전성 보증이 아님",
+          "기존 28개 보존, 신규와 실제 중복 여부는 통합 시 확인",
+          "수분차단제는 배합목적 분류이며 완제품 TEWL 감소율을 입증하지 않음"
+        ],
+        "ingredients": [
+          {
+            "id": "sodium_pca",
+            "nameKo": "소듐피씨에이",
+            "inci": "Sodium PCA",
+            "definition": "PCA의 소듐염",
+            "purpose": "보습제, 피부보습제, 헤어컨디셔닝제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=1258",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "pca",
+            "nameKo": "피씨에이",
+            "inci": "PCA",
+            "definition": "사이클릭 유기화합물",
+            "purpose": "피부보습제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://cosbot.helpcosmetic.or.kr/cid/search/ingd_view.php?no=4073",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "trehalose",
+            "nameKo": "트레할로오스",
+            "inci": "Trehalose",
+            "definition": "다이사카라이드",
+            "purpose": "보습제, 감미제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=3315",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "erythritol",
+            "nameKo": "에리스리톨",
+            "inci": "Erythritol",
+            "definition": "유기화합물",
+            "purpose": "보습제, 피부컨디셔닝제(보습제)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=2016",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "sodium_lactate",
+            "nameKo": "소듐락테이트",
+            "inci": "Sodium Lactate",
+            "definition": "락틱애씨드의 소듐염",
+            "purpose": "pH 완충제, 각질제거제, 보습제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_word.php?sw=%EC%86%8C%EB%93%90%EB%9D%BD%ED%85%8C%EC%9D%B4%ED%8A%B8",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "sorbitol",
+            "nameKo": "솔비톨",
+            "inci": "Sorbitol",
+            "definition": "헥사하이드릭알코올",
+            "purpose": "감미제, 착향제, 보습제, 피부컨디셔닝제(보습제)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=1297",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "xylitol",
+            "nameKo": "자일리톨",
+            "inci": "Xylitol",
+            "definition": "펜타하이드릭알코올",
+            "purpose": "감미제, 보습제, 피부보습제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=2620",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "propanediol",
+            "nameKo": "프로판다이올",
+            "inci": "Propanediol",
+            "definition": "유기화합물",
+            "purpose": "용제, 점도감소제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_word.php?sw=%ED%94%84%EB%A1%9C%ED%8C%90%EB%8B%A4%EC%9D%B4%EC%98%AC",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "glycine",
+            "nameKo": "글라이신",
+            "inci": "Glycine",
+            "definition": "아미노산",
+            "purpose": "완충화제, 헤어컨디셔닝제, 피부컨디셔닝제(기타)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_word.php?sw=%EA%B8%80%EB%9D%BC%EC%9D%B4%EC%8B%A0",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "alanine",
+            "nameKo": "알라닌",
+            "inci": "Alanine",
+            "definition": "아미노산",
+            "purpose": "향료, 모발컨디셔닝제, 피부컨디셔닝제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=1826",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "beta_glucan",
+            "nameKo": "베타-글루칸",
+            "inci": "Beta-Glucan",
+            "definition": "글루코오스로 구성된 폴리사카라이드",
+            "purpose": "벌킹제, 피부컨디셔닝제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=473",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "hydrogenated_lecithin",
+            "nameKo": "하이드로제네이티드레시틴",
+            "inci": "Hydrogenated Lecithin",
+            "definition": "레시틴을 수소첨가하여 얻은 원료",
+            "purpose": "계면활성제-유화제, 현탁화제-비계면활성제, 피부컨디셔닝제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=4546",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "caprylic_capric_triglyceride",
+            "nameKo": "카프릴릭/카프릭트라이글리세라이드",
+            "inci": "Caprylic/Capric Triglyceride",
+            "definition": "카프릴릭·카프릭애씨드와 글리세린의 혼합 트라이에스터",
+            "purpose": "착향제, 피부컨디셔닝제(수분차단제), 용제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=2922",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "jojoba_seed_oil",
+            "nameKo": "호호바씨오일",
+            "inci": "Simmondsia Chinensis (Jojoba) Seed Oil",
+            "definition": "호호바 씨 유래 불휘발성 오일",
+            "purpose": "헤어컨디셔닝제, 피부컨디셔닝제(수분차단제)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=4935",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "cetyl_alcohol",
+            "nameKo": "세틸알코올",
+            "inci": "Cetyl Alcohol",
+            "definition": "지방알코올",
+            "purpose": "유화안정제, 향료, 불투명화제, 계면활성제-유화제, 계면활성제-거품형성제, 점증제-수용성, 점증제-비수용성",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=996",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "cetearyl_alcohol",
+            "nameKo": "세테아릴알코올",
+            "inci": "Cetearyl Alcohol",
+            "definition": "주로 세틸·스테아릴알코올로 구성된 지방알코올 혼합물",
+            "purpose": "유화안정제, 불투명화제, 계면활성제-거품형성제, 점증제-수용성, 점증제-비수용성",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=974",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "shea_butter",
+            "nameKo": "시어버터",
+            "inci": "Butyrospermum Parkii (Shea) Butter",
+            "definition": "시어버터나무에서 추출한 원료",
+            "purpose": "피부컨디셔닝제(기타), 피부컨디셔닝제(수분차단제), 점도증가제(비수성)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=1356",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "disodium_edta",
+            "nameKo": "다이소듐이디티에이",
+            "inci": "Disodium EDTA",
+            "definition": "치환된 다이아민",
+            "purpose": "금속이온봉쇄제",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=5120",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "carbomer",
+            "nameKo": "카보머",
+            "inci": "Carbomer",
+            "definition": "가교된 아크릴릭애씨드 호모폴리머",
+            "purpose": "유화안정제, 점증제-수용성",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=2884",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "glyceryl_stearate",
+            "nameKo": "글리세릴스테아레이트",
+            "inci": "Glyceryl Stearate",
+            "definition": "글리세린과 스테아릭애씨드의 모노에스터",
+            "purpose": "착향제, 피부컨디셔닝제(유연제), 계면활성제(유화제)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_view.php?no=7644",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "stearic_acid",
+            "nameKo": "스테아릭애씨드",
+            "inci": "Stearic Acid",
+            "definition": "지방산",
+            "purpose": "착향제, 계면활성제(세정제), 계면활성제(유화제)",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/cid/search/ingd_word.php?sw=%EC%8A%A4%ED%85%8C%EC%95%84%EB%A6%AD%EC%95%A0%EC%94%A8%EB%93%9C",
+              "scope": "성분사전의 표준명·영문명·정의·배합목적",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          },
+          {
+            "id": "tocopherol",
+            "nameKo": "토코페롤",
+            "inci": "Tocopherol",
+            "definition": "지용성 비타민 E 계열, 산화방지 성분",
+            "purpose": "산화방지",
+            "checkedAt": "2026-11-27",
+            "reviewStatus": "국내 협회 공개자료 명칭·정의·배합목적 확인",
+            "mechanismStatus": "미검증",
+            "clinicalEfficacyStatus": "미검증",
+            "source": {
+              "publisher": "대한화장품협회",
+              "url": "https://kcia.or.kr/pedia/search/search_01_view.php?no=193",
+              "scope": "협회 소비자 설명: 정체성·산화방지 성분. 성분사전 원문 배합목적은 미확인",
+              "verificationMethod": "공식 도메인 검색결과 본문 확인; 일부 direct open은 가독 본문을 반환하지 않아 원문 페이지 전체 검토 완료로 표기하지 않음"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "products-expansion.json",
+      "record": {
+        "verifiedAt": "2026-11-27",
+        "verifiedNewProductCount": 17,
+        "method": "Official global brand product pages opened/searched; Full Ingredient List body observed. Only selected INCI facts retained, not complete lists. Size variants counted once.",
+        "domesticBrandDefinition": "Korean brand origin/operator; not confirmation of Korean retail availability or Korean-market formula.",
+        "brandEvidence": {
+          "brand": "Beauty of Joseon (조선미녀)",
+          "country": "KR",
+          "url": "https://beautyofjoseon.com/pages/about-page",
+          "observed": "Official site identifies GOODAI GLOBAL INC., 541 Eonju-ro, Gangnam-gu, Seoul, Republic of Korea, and Korean Hanbang brand history."
+        },
+        "targetConstraint": "Preserving 16 non-Korean products in a 50-product catalog allows at most 34/50=68% Korean brands. 80% requires at least 80 total with 64 Korean products, or a separately defined catalog scope.",
+        "products": [
+          {
+            "id": "boj-dynasty-cream",
+            "brand": "Beauty of Joseon",
+            "name": "Dynasty Cream",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/dynasty-cream",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/dynasty-cream",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Niacinamide",
+              "Squalane",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-glow-serum-propolis-niacinamide",
+            "brand": "Beauty of Joseon",
+            "name": "Glow Serum : Propolis + Niacinamide",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/glow-serum-propolis-niacinamide",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/glow-serum-propolis-niacinamide",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Propolis Extract",
+              "Niacinamide",
+              "Betaine Salicylate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-green-plum-refreshing-cleanser",
+            "brand": "Beauty of Joseon",
+            "name": "Green Plum Refreshing Cleanser",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/green-plum-refreshing-cleanser",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/green-plum-refreshing-cleanser",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Prunus Mume Fruit Water",
+              "Glycerin",
+              "Sodium Cocoyl Isethionate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-revive-serum-ginseng-snail-mucin",
+            "brand": "Beauty of Joseon",
+            "name": "Revive Serum : Ginseng + Snail Mucin",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/revive-serum-ginseng-snail-mucin",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/revive-serum-ginseng-snail-mucin",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Panax Ginseng Root Water",
+              "Snail Secretion Filtrate",
+              "Niacinamide"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-ginseng-essence-water",
+            "brand": "Beauty of Joseon",
+            "name": "Ginseng Essence Water",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/ginseng-essence-water",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/ginseng-essence-water",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Niacinamide",
+              "Panthenol",
+              "Panax Ginseng Root Water"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-red-bean-water-gel",
+            "brand": "Beauty of Joseon",
+            "name": "Red Bean Water Gel",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/red-bean-water-gel",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/red-bean-water-gel",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Phaseolus Angularis Seed Extract",
+              "Panthenol",
+              "Beta-Glucan"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-radiance-cleansing-balm",
+            "brand": "Beauty of Joseon",
+            "name": "Radiance Cleansing Balm",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/radiance-cleansing-balm",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/radiance-cleansing-balm",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Caprylic/Capric Triglyceride",
+              "Oryza Sativa (Rice) Bran Oil",
+              "Glycerin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-ginseng-cleansing-oil",
+            "brand": "Beauty of Joseon",
+            "name": "Ginseng Cleansing Oil",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/ginseng-cleansing-oil",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/ginseng-cleansing-oil",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Glycine Soja (Soybean) Oil",
+              "Panax Ginseng Seed Oil",
+              "Tocopherol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-glow-replenishing-rice-milk",
+            "brand": "Beauty of Joseon",
+            "name": "Glow Replenishing Rice Milk",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/glow-replenishing-rice-milk",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/glow-replenishing-rice-milk",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Panthenol",
+              "Kaolin",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-glow-deep-serum-rice-alpha-arbutin",
+            "brand": "Beauty of Joseon",
+            "name": "Glow Deep Serum : Rice + Alpha-Arbutin",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Alpha-Arbutin",
+              "Niacinamide",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-calming-barrier-serum",
+            "brand": "Beauty of Joseon",
+            "name": "Calming Barrier Serum : Green Tea-HA + Panthenol",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/calming-barrier-serum",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/calming-barrier-serum",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Camellia Sinensis Leaf Water",
+              "Panthenol",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-ground-rice-and-honey-glow-mask",
+            "brand": "Beauty of Joseon",
+            "name": "Ground Rice and Honey Glow Mask",
+            "type": "mask",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/ground-rice-and-honey-glow-mask",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/ground-rice-and-honey-glow-mask",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Kaolin",
+              "Honey",
+              "Oryza Sativa (Rice) Hull Powder"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-red-bean-refreshing-pore-mask",
+            "brand": "Beauty of Joseon",
+            "name": "Red Bean Refreshing Pore Mask",
+            "type": "mask",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/red-bean-refreshing-pore-mask",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/red-bean-refreshing-pore-mask",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Kaolin",
+              "Phaseolus Angularis Seed Powder",
+              "Glycerin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-apricot-blossom-peeling-gel",
+            "brand": "Beauty of Joseon",
+            "name": "Apricot Blossom Peeling Gel",
+            "type": "exfoliant",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/apricot-blossom-peeling-gel",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/apricot-blossom-peeling-gel",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Prunus Mume Flower Water",
+              "Cellulose",
+              "Allantoin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-green-plum-refreshing-toner-aha-bha",
+            "brand": "Beauty of Joseon",
+            "name": "Green Plum Refreshing Toner : AHA + BHA",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/green-plum-refreshing-toner-aha-bha",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/green-plum-refreshing-toner-aha-bha",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Glycolic Acid",
+              "Salicylic Acid",
+              "Glycerin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-light-on-serum-centella-vita-c",
+            "brand": "Beauty of Joseon",
+            "name": "Light On Serum : Centella + Vita C",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/light-on-serum-centella-vita-c",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/light-on-serum-centella-vita-c",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "3-O-Ethyl Ascorbic Acid",
+              "Centella Asiatica Extract",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          },
+          {
+            "id": "boj-revive-eye-serum-ginseng-retinal",
+            "brand": "Beauty of Joseon",
+            "name": "Revive Eye Serum : Ginseng + Retinal",
+            "type": "eye-care",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://beautyofjoseon.com/products/revive-eye-serum-ginseng-retinal",
+            "ingredientsSourceUrl": "https://beautyofjoseon.com/products/revive-eye-serum-ginseng-retinal",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Retinal",
+              "Niacinamide",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부와 실제 포장 전성분은 별도 확인 필요."
+          }
+        ],
+        "unverifiedCandidates": []
+      }
+    },
+    {
+      "file": "products-expansion-extra.json",
+      "record": {
+        "verifiedAt": "2026-11-27",
+        "verifiedNewProductCount": 17,
+        "method": "Official Round Lab global English product pages opened; Full Ingredients body observed for each distinct formula/product. Selected three INCI only; no full INCI replication. Domestic market pages and availability not individually verified.",
+        "brandEvidence": {
+          "brand": "Round Lab (라운드랩)",
+          "country": "KR",
+          "officialStoryUrl": "https://roundlab.com/pages/our-story",
+          "operatorSourceUrl": "https://roundlab.ninehire.site/homepage",
+          "governmentSourceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+          "observed": "Official Korean operator recruitment site identifies SEORIN COMPANY and Chuncheon headquarters; Gangwon State export platform identifies SEORIN COMPANY as Round Lab brand operator; official global story identifies Korean Peninsula brand/ingredient context.",
+          "koreanSiteUrl": "https://roundlab.co.kr/"
+        },
+        "products": [
+          {
+            "id": "roundlab-1025-dokdo-toner",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Toner",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-toner",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-toner",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Panthenol",
+              "Betaine",
+              "Allantoin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-cleanser",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Cleanser",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-cleanser",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-cleanser",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Sodium Cocoyl Isethionate",
+              "Ceramide NP",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-lotion",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Lotion",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-lotion",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-lotion",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Squalane",
+              "Panthenol",
+              "Sodium Hyaluronate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-cream",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Cream",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-cream",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-cream",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Ceramide NP",
+              "Ceramide AP",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-cleansing-oil",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Cleansing Oil",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-cleansing-oil",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-cleansing-oil",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Oenothera Biennis (Evening Primrose) Oil",
+              "Ceramide NP",
+              "Tocopherol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-ampoule",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Ampoule",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-ampoule",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-ampoule",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Hydrolyzed Hyaluronic Acid",
+              "Panthenol",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-mugwort-calming-cleanser",
+            "brand": "Round Lab",
+            "name": "Mugwort Calming Cleanser",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/mugwort-calming-cleanser",
+            "ingredientsSourceUrl": "https://roundlab.com/products/mugwort-calming-cleanser",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Artemisia Vulgaris Extract",
+              "Madecassoside",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-mugwort-calming-toner",
+            "brand": "Round Lab",
+            "name": "Mugwort Calming Toner",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/mugwort-calming-toner",
+            "ingredientsSourceUrl": "https://roundlab.com/products/mugwort-calming-toner",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Artemisia Vulgaris Extract",
+              "Panthenol",
+              "Allantoin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-mugwort-calming-cream",
+            "brand": "Round Lab",
+            "name": "Mugwort Calming Cream",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/mugwort-calming-cream",
+            "ingredientsSourceUrl": "https://roundlab.com/products/mugwort-calming-cream",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Artemisia Vulgaris Extract",
+              "Panthenol",
+              "Madecassoside"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-soybean-nourishing-cream",
+            "brand": "Round Lab",
+            "name": "Soybean Nourishing Cream",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/soybean-nourishing-cream",
+            "ingredientsSourceUrl": "https://roundlab.com/products/soybean-nourishing-cream",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Glycine Max (Soybean) Seed Extract",
+              "Ceramide NP",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-birch-moisturizing-cream",
+            "brand": "Round Lab",
+            "name": "Birch Moisturizing Cream",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/birch-moisturizing-cream",
+            "ingredientsSourceUrl": "https://roundlab.com/products/birch-moisturizing-cream",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Betula Platyphylla Japonica Juice",
+              "Panthenol",
+              "Sodium Hyaluronate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-birch-moisturizing-soothing-gel",
+            "brand": "Round Lab",
+            "name": "Birch Moisturizing Soothing Gel",
+            "type": "moisturizer",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/birch-moisturizing-soothing-gel",
+            "ingredientsSourceUrl": "https://roundlab.com/products/birch-moisturizing-soothing-gel",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Adansonia Digitata Seed Extract",
+              "Sodium Hyaluronate",
+              "Hyaluronic Acid"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-birch-moisturizing-toner",
+            "brand": "Round Lab",
+            "name": "Birch Moisturizing Toner",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/birch-moisturizing-toner",
+            "ingredientsSourceUrl": "https://roundlab.com/products/birch-moisturizing-toner",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Betula Platyphylla Japonica Juice",
+              "Panthenol",
+              "Sodium Hyaluronate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-birch-moisturizing-cleanser",
+            "brand": "Round Lab",
+            "name": "Birch Moisturizing Cleanser",
+            "type": "cleanser",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/birch-moisturizing-cleanser",
+            "ingredientsSourceUrl": "https://roundlab.com/products/birch-moisturizing-cleanser",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Sodium Cocoyl Alaninate",
+              "Betula Platyphylla Japonica Juice",
+              "Sodium Hyaluronate"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-soybean-nourishing-toner",
+            "brand": "Round Lab",
+            "name": "Soybean Nourishing Toner",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/soybean-nourishing-toner",
+            "ingredientsSourceUrl": "https://roundlab.com/products/soybean-nourishing-toner",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Glycine Max (Soybean) Seed Extract",
+              "Ceramide NP",
+              "Panthenol"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-soybean-nourishing-serum",
+            "brand": "Round Lab",
+            "name": "Soybean Nourishing Serum",
+            "type": "serum",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/soybean-nourishing-serum",
+            "ingredientsSourceUrl": "https://roundlab.com/products/soybean-nourishing-serum",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Panthenol",
+              "Squalane",
+              "Ceramide NP"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          },
+          {
+            "id": "roundlab-1025-dokdo-pad",
+            "brand": "Round Lab",
+            "name": "1025 Dokdo Toner Pad",
+            "type": "toner",
+            "brandCountry": "KR",
+            "isDomesticBrand": true,
+            "officialUrl": "https://roundlab.com/products/1025-dokdo-pad",
+            "ingredientsSourceUrl": "https://roundlab.com/products/1025-dokdo-pad",
+            "fullIngredientsAvailable": true,
+            "ingredientVerificationStatus": "official-full-list-observed",
+            "selectedInci": [
+              "Panthenol",
+              "Gluconolactone",
+              "Allantoin"
+            ],
+            "verifiedAt": "2026-11-27",
+            "sourceMarket": "global-English-US-store",
+            "domesticSaleStatus": "not-verified",
+            "domesticSaleSourceUrl": null,
+            "brandCountryEvidenceUrl": "https://tradesupport.gwd.go.kr/portal/cpn/roundlab",
+            "formulaCaution": "글로벌 공식 페이지 기준. 국내 판매·동일 제형 여부 및 실제 포장 전성분 별도 확인 필요."
+          }
+        ],
+        "dataQualityNotes": [
+          "Birch Moisturizing Soothing Gel Full Ingredients body lists Adansonia Digitata Seed Extract; its Active Ingredients section claims Ceramide NP but this INCI is absent in the displayed full list, so no Ceramide NP or birch-sap ingredient link was inferred.",
+          "1025 Dokdo Cleansing Oil official Full Ingredients starts with Water. Stored selected names reflect displayed source only; formula completeness and packaging match have not been independently established.",
+          "Do not copy therapeutic or disease claims from marketing sections into product descriptions. Product types here are neutral categories."
+        ],
+        "unverifiedCandidates": [
+          {
+            "url": "https://roundlab.com/products/birch-juice-moisturizing-cream",
+            "reason": "Inaccessible guessed slug; verified canonical birch-moisturizing-cream used instead."
+          }
+        ]
+      }
+    }
+  ],
+  "archive": true,
+  "currentAudit": "COMPOSITION-SOURCES.json",
+  "archiveNotice": "직전50제품 단계의 조사기록입니다. 현재 제품 수와 전체 성분표는 COMPOSITION-SOURCES.json을 확인하세요."
+}

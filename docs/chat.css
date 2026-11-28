@@ -1,0 +1,24 @@
+/* Scoped to the consultation screen; other production layouts remain unchanged. */
+.chat{max-width:850px;margin:0 auto;min-width:0}
+.chat>header{background:transparent;border-bottom:1px solid #9BB8BE;padding-bottom:20px}
+.chat h1{font-size:clamp(1.8rem,5vw,2.6rem)}
+.chat .chat-log{display:flex;flex-direction:column;gap:14px;max-height:65vh;max-height:65dvh;min-height:180px;overflow-y:auto;padding:24px 4px;scroll-margin-top:15px}
+.chat-user,.chat-answer{max-width:92%;padding:16px 20px;overflow-wrap:anywhere;min-width:0;border:1px solid #9BB8BE}
+.chat-user{align-self:flex-end;background:#DCEFF2;border-radius:14px 14px 2px 14px}
+.chat-answer{align-self:flex-start;background:white;border-radius:2px 14px 14px 14px;width:100%}
+.chat-log p:last-child{margin-bottom:0}
+.chat-log small{display:block;margin-bottom:8px;font-weight:600}
+.chat .chat-recommendation{margin-top:18px;padding:14px;border-radius:4px}
+.chat-recommendation h3{font-size:1.1rem}
+.chat-recommendation h3 button{font-weight:700;text-align:left}
+.chat-recommendation details{margin-bottom:12px}
+.chat-recommendation summary{cursor:pointer}
+.chat .caption{font-size:.82rem;color:#3A5A61}
+.chat #note-message{border-top:1px solid #9BB8BE;padding:20px 0;background:#F2F7F8}
+.chat #note-message>label{display:block;margin-bottom:10px}
+.chat #note-message select{margin-left:10px}
+.chat .composer{display:flex;align-items:stretch;gap:10px;margin-bottom:12px}
+.chat .composer textarea{flex:1;min-width:0;resize:vertical;min-height:82px;border:1px solid #9BB8BE;border-radius:7px;padding:10px 13px;background:white;color:inherit}
+.chat .composer button{align-self:flex-end;min-height:44px;flex-shrink:0}
+.chat button:focus-visible,.chat textarea:focus-visible,.chat select:focus-visible{outline:2px solid #0E6E7E;outline-offset:3px}
+@media(max-width:600px){.chat-user,.chat-answer{max-width:100%;padding:14px}.chat .chat-log{max-height:60vh;max-height:60dvh}.chat .composer{gap:7px}.chat .composer button{padding-inline:12px}.chat #note-message select{display:block;margin:7px 0 0;width:100%}.chat .chat-recommendation{padding:12px}.chat h3 button{white-space:normal}}
